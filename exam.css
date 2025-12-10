@@ -1,0 +1,214 @@
+@import url("https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Edu+NSW+ACT+Cursive:wght@400..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Pacifico&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap");
+* {
+  border: 0;
+  margin: 0;
+  box-sizing: border-box;
+  letter-spacing: 0.8px;
+  font-family: "DM Sans", sans-serif;
+}
+:root {
+  --primary-color: #7a0d1a;
+  --secondfont-color: #1d1c1c;
+  --font-color: #f7f4f4;
+  --background-color: #ebe8e8;
+  --hovercolor: #880a19;
+}
+body {
+  background-color: var(--background-color);
+  display: flex;
+  flex-direction: column;
+  row-gap: 2rem;
+}
+.top-header {
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  background-color: var(--primary-color);
+  padding: 1rem 1rem;
+  position: sticky;
+  top: 0;
+}
+.top-header-left {
+  display: flex;
+  flex-direction: row;
+  column-gap: 1rem;
+  align-items: center;
+}
+.top-header-left a {
+  text-decoration: none;
+  color: var(--font-color);
+  font-size: 1.1rem;
+  font-weight: 500;
+}
+.dropdown {
+  display: inline-block;
+}
+span {
+  vertical-align: middle;
+}
+.dropdown button {
+  background-color: var(--primary-color);
+  color: var(--font-color);
+  font-size: 1.1rem;
+  font-weight: 500;
+  padding: 0.5rem 0.5rem;
+  border: none;
+  cursor: pointer;
+}
+.dropdown a {
+  text-decoration: none;
+  color: var(--font-color);
+  font-size: 1.1rem;
+  display: block;
+  padding: 0.9rem 0.5rem;
+}
+.dropdown .content {
+  display: none;
+  position: absolute;
+  background-color: var(--primary-color);
+  box-shadow: 0px 8px 16px 0px rgba(243, 1, 1, 0.2);
+}
+.dropdown:hover .content {
+  display: block;
+}
+.dropdown:hover button {
+  background-color: var(--hovercolor);
+}
+.dropdown a:hover {
+  background-color: var(--hovercolor);
+}
+.top-header-right {
+  display: flex;
+  flex-direction: row;
+  column-gap: 1rem;
+  align-items: center;
+}
+.top-header-right a {
+  text-decoration: none;
+  color: var(--font-color);
+  font-size: 1.1rem;
+  font-weight: 500;
+}
+
+.main-body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  row-gap: 2rem;
+  padding: 0rem 10rem;
+}
+.top-main-body {
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: row;
+  column-gap: 1rem;
+  justify-content: center;
+  align-items: center;
+  font-size: 1.1rem;
+}
+.right-top {
+  width: 70%;
+  height: auto;
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: center;
+  column-gap: 1rem;
+  background-color: white;
+  padding: 0.5rem 1.2rem;
+  border-radius: 0.2rem;
+  font-weight: 500;
+}
+.right-top a {
+  text-decoration: none;
+  color: var(--primary-color);
+}
+.left-top {
+  width: 30%;
+  height: auto;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  column-gap: 1rem;
+  background-color: rgb(131, 130, 130);
+  padding: 0.5rem 1.2rem;
+  border-radius: 0.2rem;
+  color: white;
+  font-weight: 500;
+}
+.bottom-body {
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  row-gap: 1.5rem;
+  background-color: white;
+  padding: 1rem 2rem;
+}
+.bottom-body button {
+  width: fit-content;
+  height: auto;
+  padding: 0.5rem 1rem;
+  background-color: #b1afaf;
+  border-radius: 0.3rem;
+  color: black;
+  font-size: 1.1rem;
+  font-weight: 500;
+  cursor: pointer;
+}
+.name-container h1 {
+  color: var(--secondfont-color);
+  font-size: clamp(2rem, 1rem + 3vw, 4rem);
+  font-weight: 400;
+}
+.session-container {
+  width: fit-content;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  row-gap: 1rem;
+}
+.session-container p {
+  font-size: 1.2rem;
+  font-weight: 500;
+  color: var(--secondfont-color);
+}
+.result-container {
+  width: 100%;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  row-gap: 1rem;
+}
+.result-container table {
+  width: 100%;
+  align-items: center;
+  text-align: left;
+  border-collapse: collapse;
+}
+.result-container th {
+  color: var(--secondfont-color);
+  padding: 0.8rem 1rem;
+  font-size: 1.2rem;
+}
+.result-container td {
+  padding: 0.8rem 1rem;
+  font-size: 1.1rem;
+  color: var(--secondfont-color);
+}
+.result-container tr:nth-child(even) td {
+  background-color: #d7e4e7;
+}
+.td,
+a {
+  text-decoration: none;
+  color: var(--primary-color);
+}
